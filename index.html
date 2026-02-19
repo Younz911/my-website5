@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Undangan Pernikahan – Rizky & Aulia</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Cinzel:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div id="cover" class="cover">
+    <div class="cover-bg"></div>
+    <div class="cover-vignette"></div>
+    <canvas id="particleCanvas"></canvas>
+
+    <div class="cover-content">
+      <div class="rose-top">
+        <svg viewBox="0 0 200 80" xmlns="http://www.w3.org/2000/svg" width="200">
+          <path d="M100 70 Q80 50 60 55 Q40 60 50 40 Q60 20 80 30 Q90 35 100 45 Q110 35 120 30 Q140 20 150 40 Q160 60 140 55 Q120 50 100 70Z" fill="#8b1a2a" opacity="0.9"/>
+          <path d="M100 70 Q85 55 75 50 Q65 45 70 35 Q75 25 90 32 Q100 38 100 45 Q100 38 110 32 Q125 25 130 35 Q135 45 125 50 Q115 55 100 70Z" fill="#a82030" opacity="0.7"/>
+          <circle cx="100" cy="42" r="5" fill="#c0304a" opacity="0.6"/>
+          <line x1="100" y1="70" x2="100" y2="80" stroke="#2d4a1e" stroke-width="1.5"/>
+          <path d="M95 75 Q85 68 80 72" fill="none" stroke="#2d4a1e" stroke-width="1.2"/>
+          <path d="M105 75 Q115 68 120 72" fill="none" stroke="#2d4a1e" stroke-width="1.2"/>
+          <line x1="0" y1="40" x2="72" y2="40" stroke="#7a5c3a" stroke-width="0.7" opacity="0.5"/>
+          <line x1="128" y1="40" x2="200" y2="40" stroke="#7a5c3a" stroke-width="0.7" opacity="0.5"/>
+          <circle cx="88" cy="40" r="3" fill="none" stroke="#b8860b" stroke-width="0.8" opacity="0.6"/>
+          <circle cx="112" cy="40" r="3" fill="none" stroke="#b8860b" stroke-width="0.8" opacity="0.6"/>
+        </svg>
+      </div>
+
+      <p class="cover-sub">— Dengan Hormat Mengundang —</p>
+      <h1 class="cover-title">
+        <span class="name-a">Rizky</span>
+        <span class="name-amp">&</span>
+        <span class="name-b">Aulia</span>
+      </h1>
+      <p class="cover-tagline">Bersatu Dalam Ikatan Suci</p>
+
+      <div class="candle-row">
+        <div class="candle"><div class="flame"></div></div>
+        <div class="cover-date">
+          <span class="date-day">Sabtu</span>
+          <span class="date-num">14</span>
+          <span class="date-month">Juni 2025</span>
+        </div>
+        <div class="candle"><div class="flame"></div></div>
+      </div>
+
+      <div class="rose-bottom">
+        <svg viewBox="0 0 200 80" xmlns="http://www.w3.org/2000/svg" width="200">
+          <path d="M100 10 Q80 30 60 25 Q40 20 50 40 Q60 60 80 50 Q90 45 100 35 Q110 45 120 50 Q140 60 150 40 Q160 20 140 25 Q120 30 100 10Z" fill="#8b1a2a" opacity="0.9"/>
+          <path d="M100 10 Q85 25 75 30 Q65 35 70 45 Q75 55 90 48 Q100 42 100 35 Q100 42 110 48 Q125 55 130 45 Q135 35 125 30 Q115 25 100 10Z" fill="#a82030" opacity="0.7"/>
+          <circle cx="100" cy="38" r="5" fill="#c0304a" opacity="0.6"/>
+          <line x1="100" y1="10" x2="100" y2="0" stroke="#2d4a1e" stroke-width="1.5"/>
+          <path d="M95 5 Q85 12 80 8" fill="none" stroke="#2d4a1e" stroke-width="1.2"/>
+          <path d="M105 5 Q115 12 120 8" fill="none" stroke="#2d4a1e" stroke-width="1.2"/>
+          <line x1="0" y1="40" x2="72" y2="40" stroke="#7a5c3a" stroke-width="0.7" opacity="0.5"/>
+          <line x1="128" y1="40" x2="200" y2="40" stroke="#7a5c3a" stroke-width="0.7" opacity="0.5"/>
+          <circle cx="88" cy="40" r="3" fill="none" stroke="#b8860b" stroke-width="0.8" opacity="0.6"/>
+          <circle cx="112" cy="40" r="3" fill="none" stroke="#b8860b" stroke-width="0.8" opacity="0.6"/>
+        </svg>
+      </div>
+
+      <button class="open-btn" id="openBtn">Buka Undangan</button>
+    </div>
+  </div>
+
+  <main id="main" class="main hidden">
+
+    <div class="smoke-divider top-smoke"></div>
+
+    <section class="sec bismillah-sec">
+      <div class="sec-deco">
+        <span class="deco-line"></span>
+        <span class="deco-diamond">◆</span>
+        <span class="deco-line"></span>
+      </div>
+      <p class="arabic">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</p>
+      <div class="copper-divider"></div>
+      <p class="bismillah-body">
+        Dengan memohon rahmat dan ridho Allah SWT serta restu kedua orang tua,<br>
+        kami mengundang Bapak / Ibu / Saudara / i untuk hadir<br>
+        dalam perayaan pernikahan kami.
+      </p>
+      <div class="sec-deco">
+        <span class="deco-line"></span>
+        <span class="deco-diamond">◆</span>
+        <span class="deco-line"></span>
+      </div>
+    </section>
+
+    <section class="sec couple-sec">
+      <div class="section-eyebrow">❧ Mempelai ❧</div>
+      <div class="couple-grid">
+        <div class="person-card fade-in">
+          <div class="person-frame">
+            <div class="frame-corner tl"></div>
+            <div class="frame-corner tr"></div>
+            <div class="frame-corner bl"></div>
+            <div class="frame-corner br"></div>
+            <img src="https://i.pravatar.cc/400?img=12" alt="Rizky" />
+          </div>
+          <h2 class="person-name">Muhammad Rizky</h2>
+          <p class="person-role">Mempelai Pria</p>
+          <div class="copper-divider short"></div>
+          <p class="person-parents">Putra dari<br><em>Bpk. Ahmad Fauzi & Ibu Sari Mulyani</em></p>
+        </div>
+
+        <div class="couple-center-col">
+          <div class="rose-center">
+            <svg viewBox="0 0 80 120" xmlns="http://www.w3.org/2000/svg" width="60">
+              <path d="M40 20 Q28 32 24 28 Q16 24 20 36 Q24 48 34 42 Q38 40 40 34 Q42 40 46 42 Q56 48 60 36 Q64 24 56 28 Q52 32 40 20Z" fill="#8b1a2a"/>
+              <path d="M40 20 Q33 29 30 28 Q24 26 26 34 Q28 42 36 38 Q40 36 40 30 Q40 36 44 38 Q52 42 54 34 Q56 26 50 28 Q47 29 40 20Z" fill="#c0304a" opacity="0.6"/>
+              <circle cx="40" cy="32" r="4" fill="#e04060" opacity="0.5"/>
+              <line x1="40" y1="42" x2="40" y2="110" stroke="#2d4a1e" stroke-width="1.5"/>
+              <path d="M38 65 Q28 60 24 65" fill="none" stroke="#2d4a1e" stroke-width="1.2"/>
+              <path d="M42 80 Q52 75 56 80" fill="none" stroke="#2d4a1e" stroke-width="1.2"/>
+            </svg>
+          </div>
+          <p class="amp-big">&</p>
+        </div>
+
+        <div class="person-card fade-in">
+          <div class="person-frame">
+            <div class="frame-corner tl"></div>
+            <div class="frame-corner tr"></div>
+            <div class="frame-corner bl"></div>
+            <div class="frame-corner br"></div>
+            <img src="https://i.pravatar.cc/400?img=47" alt="Aulia" />
+          </div>
+          <h2 class="person-name">Aulia Rahmawati</h2>
+          <p class="person-role">Mempelai Wanita</p>
+          <div class="copper-divider short"></div>
+          <p class="person-parents">Putri dari<br><em>Bpk. Hasan Basri & Ibu Dewi Lestari</em></p>
+        </div>
+      </div>
+    </section>
+
+    <div class="blood-strip"></div>
+
+    <section class="sec event-sec">
+      <div class="section-eyebrow">❧ Rangkaian Acara ❧</div>
+      <div class="events-grid">
+        <div class="event-card fade-in">
+          <div class="event-candles">
+            <div class="candle sm"><div class="flame sm"></div></div>
+            <div class="candle sm"><div class="flame sm"></div></div>
+          </div>
+          <h3 class="event-name">Akad Nikah</h3>
+          <div class="copper-divider short"></div>
+          <p class="event-detail-date">Sabtu, 14 Juni 2025</p>
+          <p class="event-detail-time">08.00 – 10.00 WIB</p>
+          <p class="event-detail-loc">Masjid Al-Hikmah<br>Jl. Sudirman No. 12, Jakarta</p>
+          <a href="https://maps.google.com/?q=Masjid+Al-Hikmah+Jakarta" target="_blank" class="map-link">◈ Lihat Lokasi</a>
+        </div>
+
+        <div class="event-divider-col">
+          <div class="event-vline"></div>
+          <div class="vline-rose">
+            <svg viewBox="0 0 30 30" width="24" height="24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M15 4 Q10 10 8 8 Q4 6 6 12 Q8 18 12 15 Q14 13 15 10 Q16 13 18 15 Q22 18 24 12 Q26 6 22 8 Q20 10 15 4Z" fill="#8b1a2a"/>
+              <circle cx="15" cy="12" r="2.5" fill="#c0304a" opacity="0.5"/>
+            </svg>
+          </div>
+          <div class="event-vline"></div>
+        </div>
+
+        <div class="event-card fade-in">
+          <div class="event-candles">
+            <div class="candle sm"><div class="flame sm"></div></div>
+            <div class="candle sm"><div class="flame sm"></div></div>
+          </div>
+          <h3 class="event-name">Resepsi</h3>
+          <div class="copper-divider short"></div>
+          <p class="event-detail-date">Sabtu, 14 Juni 2025</p>
+          <p class="event-detail-time">11.00 – 14.00 WIB</p>
+          <p class="event-detail-loc">Grand Orchid Ballroom<br>Jl. Thamrin No. 5, Jakarta</p>
+          <a href="https://maps.google.com/?q=Grand+Orchid+Hotel+Jakarta" target="_blank" class="map-link">◈ Lihat Lokasi</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="blood-strip"></div>
+
+    <section class="sec countdown-sec">
+      <div class="section-eyebrow light">❧ Hitung Mundur ❧</div>
+      <div class="cd-row">
+        <div class="cd-unit">
+          <div class="cd-num" id="cd-days">00</div>
+          <div class="cd-label">Hari</div>
+        </div>
+        <div class="cd-colon">:</div>
+        <div class="cd-unit">
+          <div class="cd-num" id="cd-hours">00</div>
+          <div class="cd-label">Jam</div>
+        </div>
+        <div class="cd-colon">:</div>
+        <div class="cd-unit">
+          <div class="cd-num" id="cd-minutes">00</div>
+          <div class="cd-label">Menit</div>
+        </div>
+        <div class="cd-colon">:</div>
+        <div class="cd-unit">
+          <div class="cd-num" id="cd-seconds">00</div>
+          <div class="cd-label">Detik</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="blood-strip"></div>
+
+    <section class="sec gallery-sec">
+      <div class="section-eyebrow">❧ Galeri ❧</div>
+      <div class="gallery-masonry">
+        <div class="gal-item fade-in">
+          <img src="https://picsum.photos/seed/dark1/400/560" alt="foto 1" />
+          <div class="gal-hover-overlay"><span>Prewedding I</span></div>
+        </div>
+        <div class="gal-col">
+          <div class="gal-item fade-in">
+            <img src="https://picsum.photos/seed/dark2/400/280" alt="foto 2" />
+            <div class="gal-hover-overlay"><span>Sesi Malam</span></div>
+          </div>
+          <div class="gal-item fade-in">
+            <img src="https://picsum.photos/seed/dark3/400/260" alt="foto 3" />
+            <div class="gal-hover-overlay"><span>Sesi Indoor</span></div>
+          </div>
+        </div>
+        <div class="gal-item fade-in">
+          <img src="https://picsum.photos/seed/dark4/400/560" alt="foto 4" />
+          <div class="gal-hover-overlay"><span>Prewedding II</span></div>
+        </div>
+      </div>
+      <div class="gallery-bottom">
+        <div class="gal-item wide fade-in">
+          <img src="https://picsum.photos/seed/dark5/900/340" alt="foto 5" />
+          <div class="gal-hover-overlay"><span>Sesi Outdoor</span></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="blood-strip"></div>
+
+    <section class="sec wishes-sec">
+      <div class="section-eyebrow">❧ Doa & Ucapan ❧</div>
+      <div class="wishes-layout">
+        <div class="wishes-form-wrap fade-in">
+          <p class="wishes-intro">Tuliskan doa dan ucapan terbaik Anda untuk kedua mempelai.</p>
+          <input type="text" id="wish-name" placeholder="Nama Anda" />
+          <textarea id="wish-msg" rows="4" placeholder="Ucapan & doa..."></textarea>
+          <button id="wish-submit" class="submit-btn">Kirim Ucapan ◈</button>
+        </div>
+        <div class="wishes-list-wrap">
+          <div id="wishesList" class="wishes-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-roses">
+        <svg viewBox="0 0 400 60" xmlns="http://www.w3.org/2000/svg" width="100%" preserveAspectRatio="xMidYMid meet">
+          <line x1="0" y1="30" x2="155" y2="30" stroke="#7a5c3a" stroke-width="0.7" opacity="0.4"/>
+          <path d="M200 10 Q185 22 180 20 Q170 18 173 28 Q176 38 184 34 Q190 32 200 24 Q210 32 216 34 Q224 38 227 28 Q230 18 220 20 Q215 22 200 10Z" fill="#8b1a2a" opacity="0.8"/>
+          <circle cx="200" cy="26" r="4" fill="#c0304a" opacity="0.5"/>
+          <line x1="245" y1="30" x2="400" y2="30" stroke="#7a5c3a" stroke-width="0.7" opacity="0.4"/>
+        </svg>
+      </div>
+      <h2 class="footer-names">Rizky & Aulia</h2>
+      <div class="copper-divider short" style="margin:1.2rem auto"></div>
+      <p class="footer-quote">"Dan di antara tanda-tanda kebesaran-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, supaya kamu cenderung dan merasa tenteram kepadanya."</p>
+      <p class="footer-ayat">— QS. Ar-Rum: 21 —</p>
+      <div class="copper-divider short" style="margin:1.5rem auto 1rem"></div>
+      <p class="footer-thanks">Terima kasih atas doa dan kehadiran Anda</p>
+      <div class="footer-candles">
+        <div class="candle"><div class="flame"></div></div>
+        <div class="candle"><div class="flame"></div></div>
+        <div class="candle"><div class="flame"></div></div>
+      </div>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
